@@ -37,7 +37,7 @@ First lets start with the code that gets the color sensor to return the values. 
       Serial.print(frequencyB);//printing RED color frequency
       Serial.println("  ");  
   
-Instead of just getting a single value an average of three values were take in attempt to get more accurate readings. To do this the first part was looped three times and each time the frequencies were saved into an array. Then then the average of these arrays were calculated. Finally the average was printed to the monitor.  
+Instead of just getting a single value an average of three values was take in attempt to get more accurate readings. To do this the first part was looped three times and each time the frequencies were saved into an array. Then the average of these arrays were calculated by adding the elements and dividing by 3. Finally the average was printed to the monitor.  
   
       // in the loop
       delay(100);
@@ -59,7 +59,7 @@ Instead of just getting a single value an average of three values were take in a
       Serial.println(aveB);
       n = 0;  
   
-Now that the values and taken and the averages were calculated ranges need to be established. This was done by taking measurements and recording them to see what values each color produces. After that these values were used in if statements where the correct will print out.  
+Now that the values were taken and the averages were calculated ranges need to be established. This was done by taking measurements and recording them to see what values each color produces. After that these values were used in if statements where the correct will print out.  
   
         if (frequencyR > 130 && frequencyR<170 && frequencyG > 125 && frequencyG < 165 && frequencyB >140 && frequencyB < 
     180 ){
