@@ -1,0 +1,4 @@
+The biggest problem with this project was the inconsistency in the values the color sensor gave. One time the values during testing will produce values that seem good then a few minutes later you use the exact same color and the values could be up to 100 different. Plus the distance the color is from the sensor and the ambient light are factors. Without consistent values its almost impossible to come up with thresholds to determine the color being sensed. To help this a little bit I decided to print off a larger Ph color scale and use that instead. There was still quite a bit of inconsistency but some colors could be determined.   
+  ![ph chart](http://www.middleschoolchemistry.com/img/content/lessons/6.8/universal_indicator_chart.jpg)  
+
+      
