@@ -1,4 +1,4 @@
-First lets start with the code that gets the color sensor to return the values. The color sensor needs to return three values to make it effective, a red frequency, green frequency and blue frequency. This code takes in the values from the sensor by setting the s2 and s3 pins to high or low to determine what color to read. The code then reads in the frequency using pulseIn. After that the value is re mapped to get numbers between 0 and 255. Next the value is printed to the serial monitor. This is repeated for each color. (This general color sensing was modified from something I found Online, I was unable to find it again) 
+First lets start with the code that gets the color sensor to return the values. The color sensor needs to return three values to make it effective, a red frequency, green frequency and blue frequency. This code takes in the values from the sensor by setting the s2 and s3 pins to high or low to determine what color to read(see chart). The code then reads in the frequency using pulseIn. After that the value is re mapped to get numbers between 0 and 255. Next the value is printed to the serial monitor. This is repeated for each color. (This general color sensing was modified from something I found Online, I was unable to find it again) 
   
        digitalWrite(S2,LOW);
       digitalWrite(S3,LOW);
@@ -87,7 +87,10 @@ The last part talk about is the interrupt for the button. In the setup there is 
       pinMode(S3, OUTPUT);
       pinMode(sensorOut, INPUT);
       pinMode(buttonPin, INPUT);
-      attachInterrupt(0,pin_ISR, CHANGE);
+      attachInterrupt(0,pin_ISR, CHANGE);  
+    
+  ![table](http://howtomechatronics.com/wp-content/uploads/2016/05/TCS230-Color-Sensor-Frequency-Scaling-Photodiode-Type-Table.png)
+
      
   
   
