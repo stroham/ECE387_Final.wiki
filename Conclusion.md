@@ -1,0 +1,4 @@
+Overall the limitations brought on by the color sensor make this system unlikely to be helpful to anyone. The results were very inaccurate and it would probably take more time to use the system than to just compare the strip to the provided chart. Despite this I was able to utilize a color sensor to take the reading, do a quick calculation to try and determine water quality all at the press of a button. Maybe a more advanced system would make doing many samples much easier but for now your just going to have to do it the hard way.   
+  
+ [Final Video](https://www.youtube.com/watch?v=KOe2IT8pY9g)
+  
